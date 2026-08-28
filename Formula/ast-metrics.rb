@@ -1,28 +1,28 @@
 class AstMetrics < Formula
   desc "Multi-language code analyzer: complexity, coupling, maintainability"
   homepage "https://ast-metrics.dev"
-  version "0.42.1"
+  version "0.43.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.42.1/ast-metrics_Darwin_arm64"
-      sha256 "56e8b01dbd95a46f029025e540ba4a15b890e344129e91c4223ae68c38c12327"
+      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.43.0/ast-metrics_Darwin_arm64"
+      sha256 "02c371dc2008a7891258200acbdb70016dacb56c2bc2a7e620704447f180da7b"
     end
     on_intel do
-      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.42.1/ast-metrics_Darwin_x86_64"
-      sha256 "052269e3fc6fffd50f3cff405bc46bb54ea110e5712f3cabde16abe5bf68fd3e"
+      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.43.0/ast-metrics_Darwin_x86_64"
+      sha256 "cc17a37b9b63ed09c7e8d16c3be1cfed0e274804569872045e2ba0a744d81972"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.42.1/ast-metrics_Linux_arm64"
-      sha256 "18304ef609f097d2973f87874a48132248dbee0780ec16ef29bceb66f46bd767"
+      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.43.0/ast-metrics_Linux_arm64"
+      sha256 "a433e8ead98e920e8361c355d6442a038244ea695ba625abce3b0ab5fb3bb941"
     end
     on_intel do
-      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.42.1/ast-metrics_Linux_x86_64"
-      sha256 "9b3c5b087056cf636f17864d0ab97b760a78646447644644a916f49ac3da2396"
+      url "https://github.com/ast-metrics/ast-metrics/releases/download/v0.43.0/ast-metrics_Linux_x86_64"
+      sha256 "afebb971f6b16878e3a4e58b74e0e6dcf9a9161f34b54547a7799219df789161"
     end
   end
 
